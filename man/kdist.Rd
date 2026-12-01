@@ -11,7 +11,7 @@ dk etc, and weiplot.
 }
 \section{dk functions}{
 
-The {kdist} functions dk, pk, qk and rk, calculates the K-distribution
+The \{kdist\} functions dk, pk, qk and rk, calculates the K-distribution
 }
 
 \section{weiplot functions}{

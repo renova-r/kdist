@@ -1,6 +1,6 @@
 Package: kdist
 Title: K-Distribution and Weibull Paper
-Version: 0.2
+Version: 0.2.9001
 Authors@R: person("Tim", "Lamont-Smith", email = "t.lamontsmith@gmail.com",
                   role = c("aut", "cre"))
 Maintainer: Tim Lamont-Smith <t.lamontsmith@gmail.com>
@@ -8,6 +8,7 @@ Author: Tim Lamont-Smith [aut, cre]
 Description: Density, distribution function, quantile function and random generation
              for the K-distribution. A plotting function that plots data on Weibull
              paper and another function to draw additional lines. See results from package in T Lamont-Smith (2018), submitted J. R. Stat. Soc.
+    Compatibility updates by Renova.
 Depends: R (>= 3.1.1)
 Imports: stats, graphics
 License: GPL-3
